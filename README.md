@@ -3,6 +3,17 @@
 An automated LLM-driven pipeline for collecting, validating, and structuring species data for native plant gardening applications, including traits, care requirements, phenology, pollinator interactions, and imagery.
 
 
+## Relationship to Pollinator Yards
+
+This repository is a core component of **Pollinator Yards**, an AI-driven system that integrates spatial modeling, large ensemble learning, and LLM-based knowledge pipelines to deliver yard-scale native plant recommendations for pollinator conservation.
+
+The species knowledge produced here is consumed by downstream modeling and decision layers within the Pollinator Yards framework.
+
+Main project repository:  
+https://github.com/kpmainali/pollinator_yards
+
+
+
 ## Overview
 
 This project automates the collection of comprehensive plant species information through three main pipelines:
@@ -174,7 +185,7 @@ Internal use for Pollinator Yard project.
 
 ## Contributors
 
-- **Kumar Mainali** — ...
-- **Sahil Kharel** — ...
+- **Kumar Mainali**
+- **Sahil Kharel**
 
 
