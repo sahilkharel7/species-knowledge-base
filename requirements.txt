@@ -1,0 +1,34 @@
+# =============================================================================
+# Pollinator Yard - Python Dependencies
+# =============================================================================
+
+# ===== Core Data Processing =====
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# ===== PDF Extraction =====
+pdfplumber>=0.10.0
+PyPDF2>=3.0.0
+
+# ===== LLM APIs =====
+openai>=1.0.0
+anthropic>=0.18.0
+
+# ===== Web Scraping =====
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+playwright>=1.40.0
+
+# ===== Environment Management =====
+python-dotenv>=1.0.0
+
+# ===== Progress & Utilities =====
+tqdm>=4.66.0
+
+# ===== Visualization (Optional) =====
+matplotlib>=3.8.0
+
+# =============================================================================
+# Post-install: Run `playwright install chromium` for PDF scrapers
+# =============================================================================

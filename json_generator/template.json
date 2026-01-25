@@ -1,0 +1,112 @@
+{
+  "species": [
+    {
+      "scientific_name": "Aquilegia canadensis",
+      "common_name": "Red columbine",
+      "suitability_tier": null,
+      "traits": {
+        "flower_color": [
+          "red",
+          "yellow"
+        ],
+        "bloom_season": [
+          "March",
+          "April",
+          "May",
+          "June",
+          "July"
+        ],
+        "sun": [
+          "light to moderate shade",
+          "partly to fully shaded woodland environments",
+          "does not tolerate prolonged exposure to direct sun"
+        ],
+        "water": "Growth is best under consistent moisture; soil or growing media should be kept evenly moist during germination and early establishment. Mature plants tolerate periods of drought. Sites or soils that remain persistently wet or waterlogged should be avoided.",
+        "deer_resistant": false,
+        "pollinators": [
+          "hummingbirds",
+          "ruby-throated hummingbird (Archilochus colubris)",
+          "bees",
+          "bumblebees",
+          "hawkmoths"
+        ],
+        "maintenance": "Generally not subject to high rates of disease or herbivory. Leaf miner damage may occur but is typically cosmetic. Reported as little bothered by powdery mildew or broad mites. Sometimes browsed by deer. Unpalatable to livestock.",
+        "height": {
+          "original": {
+            "min": 15,
+            "max": 90,
+            "unit": "cm"
+          },
+          "converted": {
+            "min": 6,
+            "max": 35,
+            "unit": "in"
+          }
+        },
+        "width": {
+          "original": {
+            "min": null,
+            "max": null,
+            "unit": null
+          },
+          "converted": {
+            "min": null,
+            "max": null,
+            "unit": null
+          }
+        },
+        "native_regions": [
+          "eastern North America",
+          "central North America",
+          "Nova Scotia",
+          "Saskatchewan",
+          "northern Florida",
+          "western Oklahoma",
+          "eastern Texas"
+        ],
+        "soil_type": [
+          "well-drained sandy loams",
+          "sandy soils",
+          "rocky soils",
+          "limestone-based (calcareous) soils",
+          "circumneutral soils",
+          "slightly acidic soils",
+          "thin soils over bedrock",
+          "gravelly soils",
+          "not overly rich soils"
+        ],
+        "growth_rate": null,
+        "wildlife_value": [
+          "important nectar source for hummingbirds",
+          "supports pollination by multiple bee species",
+          "pollinated by hummingbirds, bees, and hawkmoths",
+          "reported as unpalatable to livestock",
+          "able to resprout from underground caudex after fire disturbance"
+        ],
+        "seasonal_interest": [
+          "showy spring to early-summer flowers",
+          "fruiting in mid to late summer",
+          "aboveground portions die back to the caudex in mid to late autumn",
+          "fern-like foliage during the growing season"
+        ],
+        "flower_size_original": "showy",
+        "flower_size_class": null,
+        "inflorescence": true
+      },
+      "care_summary": "Aquilegia canadensis grows best in light to moderate shade. Prolonged direct sun exposure is reported to stunt growth. It prefers loose, well-drained soils including sandy, rocky, and limestone-based soils. Avoid soils described as overly rich, as these are associated with weaker growth and reduced plant longevity. Growth is best under consistent moisture, though mature plants tolerate drought. Seeds mature when black and may be stored dry at approximately 5–6°C for up to four months. A 3–4 week period of moist cold stratification at approximately 5°C may speed germination. Germination occurs in approximately 3–4 weeks at greenhouse temperatures of 21–24°C when media is kept evenly moist. Fertilization during germination is discouraged.",
+      "description": "Aquilegia canadensis is a perennial herb in the buttercup family (Ranunculaceae) with a vertical underground stem (caudex) and fibrous roots. Plants are reported in the sources as 15–90 cm tall. Leaves are compound and divided into obovate leaflets, giving a fern-like appearance. Flowers are nodding and downward-facing, with red petal-like sepals and yellow petals extended into tubular nectar spurs that become redder toward the tips. Blooming occurs from March through July. Fruits develop in mid to late summer as a cluster of five pod-shaped follicles that split open to release numerous small black seeds. The species is native to eastern and central North America and occurs in dry to mesic woods, forest edges, savannas, cedar glades, pine woods, mixed conifer–hardwood forests, rocky hillsides, bluffs, calcareous cliffs, outcrops, shorelines, roadsides, quarries, and peat bogs. Pollination is primarily by hummingbirds, with bees, bumblebees, and hawkmoths also reported.",
+      "usda_Hardiness_zones": {
+        "min": 3,
+        "max": 8
+      },
+      "what_else_matters": [
+        "short-lived perennial reported to live approximately 3–5 years",
+        "readily reproduces by seed and may self-seed",
+        "aboveground portions die back completely in autumn",
+        "resprouts from underground caudex after fire or disturbance",
+        "waxy leaves shed water-based pesticides",
+        "reported as unpalatable to livestock"
+      ]
+    }
+  ]
+}
